@@ -4,25 +4,32 @@ h1 {
 
 h2 {
     color:burlywood;
+    font-family:'Courier New';
 }
 
 p {
     color:darkseagreen;
+    font-family:Georgia;
 }
 
 table {
     color:dimgrey;
-    border-color:aquamarine
+    border-color:aquamarine;
+    font-family:Verdana;
+    
 }
 
 body {
     background-color:black;
+    font-family:sans-serif;
 }
 
 tr {
     text-align:center;
+    font-family:'Trebuchet MS';
 }
 
 ol {
-    color:lightseagreen
+    color:lightseagreen;
+    font-family:Times;
 }
