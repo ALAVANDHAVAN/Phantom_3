@@ -1,0 +1,28 @@
+h1 {
+    color:cornflowerblue;
+}
+
+h2 {
+    color:burlywood;
+}
+
+p {
+    color:darkseagreen;
+}
+
+table {
+    color:dimgrey;
+    border-color:aquamarine
+}
+
+body {
+    background-color:black;
+}
+
+tr {
+    text-align:center;
+}
+
+ol {
+    color:lightseagreen
+}
